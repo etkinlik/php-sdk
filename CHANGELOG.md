@@ -1,3 +1,7 @@
+## 2.0.13
+
+- OpenAPI 2.0.13: impression endpoint documents `user_agent` and `ip` as required fields, defines an impression as an event detail page opening, and notes silent bot filtering, 30-minute deduplication, and privacy/cookie handling.
+
 ## 2.0.12
 
 - Regenerated from OpenAPI 2.0.12; new release tag (`v2.0.11` is immutable on GitHub after first publish).

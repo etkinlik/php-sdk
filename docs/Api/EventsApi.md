@@ -190,7 +190,7 @@ try {
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | **id** | **int**| Event ID. | |
-| **event_impression_request** | [**\EtkinlikIo\Api\Model\EventImpressionRequest**](../Model/EventImpressionRequest.md)|  | [optional] |
+| **event_impression_request** | [**\EtkinlikIo\Api\Model\EventImpressionRequest**](../Model/EventImpressionRequest.md)|  | |
 
 ### Return type
 
