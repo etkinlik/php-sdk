@@ -1,3 +1,7 @@
+## 2.0.14
+
+- OpenAPI 2.0.14: Event resource adds `event_status` (`SCHEDULED`, `CANCELED` or `POSTPONED`). Canceled and postponed events stay in `GET /events` until their start time passes, so integrations following `sort_by=updated` learn of the cancellation. Existing fields are unchanged.
+
 ## 2.0.13
 
 - OpenAPI 2.0.13: impression endpoint documents `user_agent` and `ip` as required fields, defines an impression as an event detail page opening, and notes silent bot filtering, 30-minute deduplication, and privacy/cookie handling.
