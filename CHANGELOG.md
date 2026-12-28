@@ -1,3 +1,7 @@
+## 2.0.15
+
+- OpenAPI 2.0.15: `modified_at` is also set when an event becomes available in the API after its approval, so integrations following `sort_by=updated` do not miss it. Documentation only; fields are unchanged.
+
 ## 2.0.14
 
 - OpenAPI 2.0.14: Event resource adds `event_status` (`SCHEDULED`, `CANCELED` or `POSTPONED`). Canceled and postponed events stay in `GET /events` until their start time passes, so integrations following `sort_by=updated` learn of the cancellation. Existing fields are unchanged.
