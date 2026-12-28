@@ -1,3 +1,7 @@
+## 2.0.16
+
+- OpenAPI 2.0.16: `GET /events`: `take` is no longer capped at 100 in the schema, so the SDK accepts larger values for a one-time initial import. Up to 100 per request stays the recommendation, and larger values are not guaranteed. `GET /venues` still returns at most 100.
+
 ## 2.0.15
 
 - OpenAPI 2.0.15: `modified_at` is also set when an event becomes available in the API after its approval, so integrations following `sort_by=updated` do not miss it. Documentation only; fields are unchanged.
