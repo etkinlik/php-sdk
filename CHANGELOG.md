@@ -1,3 +1,10 @@
+## 2.1.0
+
+- OpenAPI 2.1.0.
+- **Breaking for code that reads them:** the deprecated `start`, `end` and `venue` fields are removed from the Event model. Use `start_r001` and `end_r001` with `timezone`, and `venue_type` with `venue_data`.
+- API responses are unchanged: the legacy fields are still returned, so apps on earlier SDK versions keep working.
+- `end_r001` is null when the end time is unknown. The legacy `end` field was `start` plus 2 hours in that case, not a real end time.
+
 ## 2.0.16
 
 - OpenAPI 2.0.16: `GET /events`: `take` is no longer capped at 100 in the schema, so the SDK accepts larger values for a one-time initial import. Up to 100 per request stays the recommendation, and larger values are not guaranteed. `GET /venues` still returns at most 100.
