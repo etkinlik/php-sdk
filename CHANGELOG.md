@@ -1,3 +1,10 @@
+## 2.2.0
+
+- OpenAPI 2.2.0.
+- **Type change:** `lat` and `lng` are nullable in the Venue model.
+- Venue `lat` and `lng` are null when the real location is not known. Placeholder coordinates such as `0,0` or a city's general point are no longer returned.
+- Venue `status` `1` now means the venue is published on etkinlik.io. Venues are published by automatic checks instead of manual approval.
+
 ## 2.1.0
 
 - OpenAPI 2.1.0.
