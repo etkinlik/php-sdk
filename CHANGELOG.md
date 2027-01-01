@@ -1,3 +1,8 @@
+## 2.2.1
+
+- OpenAPI 2.2.1.
+- From 25 January 2027, event `phone` and `email` are also null once 30 days have passed since the event ended. Documentation only; fields are unchanged.
+
 ## 2.2.0
 
 - OpenAPI 2.2.0.

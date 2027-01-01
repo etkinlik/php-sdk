@@ -17,8 +17,8 @@ Name | Type | Description | Notes
 **is_free** | **bool** | &#x60;true&#x60; if the event is free, otherwise &#x60;false&#x60;. |
 **poster_url** | **string** | Event poster image URL. |
 **ticket_url** | **string** | Direct ticket URL. Includes &#x60;publisher_code&#x60; (not the API token). When a ticket partner URL is missing, the redirect falls back to the event page. |
-**phone** | **string** | Contact phone for the event; null when not set. | [optional]
-**email** | **string** | Contact email for the event; null when not set. | [optional]
+**phone** | **string** | Contact phone for the event; null when not set. From 25 January 2027 also null once 30 days have passed since the event ended. | [optional]
+**email** | **string** | Contact email for the event; null when not set. From 25 January 2027 also null once 30 days have passed since the event ended. | [optional]
 **facebook_url** | **string** | Facebook profile or page for the event; null when not set. | [optional]
 **twitter_url** | **string** | Twitter handle or URL for the event; null when not set. | [optional]
 **hashtag** | **string** | Hashtag for the event; null when not set. | [optional]
